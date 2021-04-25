@@ -8,3 +8,5 @@ These images should make it clearer to see where the pins are located.
 ![](https://i.ibb.co/8xWvW8V/IMG-2273.jpg)
 ![](https://i.ibb.co/NCJ5bJd/IMG-2271.jpg)
 ![](https://i.ibb.co/FzkpYWS/IMG-2270.jpg)
+
+The connector housing (lightning or 30 pin) is a cylinder that can be removed from the main body but the parts that form the cylinder are glued together. It can be opened with caution but it is highly likely that it will be broken in the process.
